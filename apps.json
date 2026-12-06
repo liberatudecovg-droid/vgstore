@@ -1,10 +1,7 @@
-[
-  {
-    "name": "Mi App",
-    "packageName": "com.ejemplo.miapp",
-    "version": "1.0.0",
-    "description": "App personalizada",
-    "iconUrl": "https://via.placeholder.com/150",
-    "apkUrl": "https://ejemplo.com/app.apk"
-  }
-]
+{
+  "versionCode": 3,
+  "versionName": "4.6",
+  "apkUrl": "https://www.mediafire.com/file/wzlv7yosusarsa5/fucion_9.apk/file",
+  "changelog": "• Nuevos filtros de operadores\n• Mayor velocidad de respuesta",
+  "forceUpdate": false
+}
