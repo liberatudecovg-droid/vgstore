@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "4.7",
+  "versionCode": 5,
+  "versionName": "4.8",
   "apkUrl": "https://github.com/liberatudecovg-droid/vgstore/releases/download/4.7/fucion13.apk",
   "changelog": "• Nuevos filtros de operadores\n• Mayor velocidad de respuesta",
   "forceUpdate": false
