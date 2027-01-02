@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "4.9",
+  "versionCode": 7,
+  "versionName": "5.0",
   "apkUrl": "https://github.com/liberatudecovg-droid/vgstore/releases/download/4.9/4.9.vercion.6.apk",
   "changelog": "• Nuevos filtros de operadores\n• Mayor velocidad de respuesta",
   "forceUpdate": false
